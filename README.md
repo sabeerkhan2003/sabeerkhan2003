@@ -48,12 +48,19 @@ I'm a Software Engineer with 2+ years of experience building responsive, scalabl
 
 ---
 
-### 🚀 Featured Work
+### 🚀 Featured Projects
 
-- **ChildEra** – A childcare management platform built with React, JavaScript/TypeScript, reusable components, and Redux-based state management.
-- **Personal Portfolio** – My developer portfolio showcasing my background, skills, and work.
+- **ChildEra** – A childcare management platform built with React, JavaScript, reusable components, and Redux Toolkit for managing application workflows and user interactions.
 
-🌐 [Visit My Portfolio](https://sabeer-portfolio-beta.vercel.app/)
+- **Paperwork Application** – A childcare paperwork management module designed to streamline digital form handling, documentation, and administrative workflows, including parent-facing and admin-managed forms.
+
+  🔗 [Explore Paperwork Application](https://paperwork-app-qa-58609531453.us-central1.run.app/)
+
+- **Machine Learning Projects** – Academic and practical projects exploring machine learning techniques, data analysis, model development, and AI-driven problem-solving.
+
+- **Personal Portfolio** – My developer portfolio showcasing my technical skills, experience, and projects.
+
+  🌐 [Visit My Portfolio](https://sabeer-portfolio-beta.vercel.app/)
 
 ---
 
